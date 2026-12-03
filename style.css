@@ -1,0 +1,245 @@
+*{
+    box-sizing:border-box;
+}
+.fit-header{
+    background-color: black;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:8px 30px;
+}
+.header{
+    padding:0;
+}
+.header h1{
+    color:#ffffff;
+    font-size:30px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 1000;
+    font-style: italic;
+    margin:0;
+}
+span{
+    color:orangered
+}
+.main{
+    position:relative;
+    background-image: url(luke-witter-k47w6BeapCs-unsplash.jpg);
+    height:100vh;
+    background-size: cover;
+    background-attachment:fixed;
+    background-repeat: no-repeat;
+    animation: gym 90s infinite;
+}
+.main::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.45);
+    pointer-events:none;
+}
+.main > *{
+    position:relative;
+    z-index:1;
+}
+
+.nav-bar{
+    display:flex;
+    align-items:center;
+}
+.nav-bar ul li a:hover{
+    text-decoration:underline;
+}
+nav ul{
+    display:flex;
+    align-items:center;
+    margin:0;
+    padding:0;
+    gap:25px;
+}
+nav ul li{
+    list-style:none;
+
+}
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:20px;
+}
+.main-content{
+    color:#ffffff;
+    padding:30px 30px;
+}
+.main-content h2{
+    font-weight:bold;
+    font-size:40px;
+}
+.main-content p{
+    font-size:20px;
+    
+}
+button{
+    background-color:orangered;
+    color:#ffffff;
+    font-size:15px;
+    height:30px;
+    width:130px;
+    border:none;
+    border-radius:10px;
+    transition:0.5s;
+    font-weight:bold;
+    margin:0 20px;
+}
+button:hover{
+    color:black;
+    background-color:#ffffff;
+}
+.our-services h2{
+    padding:15px;
+    text-align:center;
+}
+.service-one {
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    max-width:1200px;
+    margin:0 auto;
+    padding:0 30px 30px;
+}
+
+.service-two {
+    min-width:0;
+}
+.service-two img{
+    display:block;
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:20px;
+}
+.plan{
+    text-align:center;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+.plans-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.container-plan:hover{
+    transform:scale(1.09)
+}
+.plan h2{
+    font-size:25px;
+    font-weight:bold;
+}
+.container{
+   border:2px solid black;
+   width:250px;
+   background-color:orange;
+   border-radius:30px;
+}
+.container-two{
+   border:2px solid black;
+   width:280px;
+   background-color:rgb(151, 241, 33);
+   border-radius:30px;
+}
+.container-three{
+    border:2px solid black;
+   width:250px;
+   background-color:rgb(15, 210, 168);
+   border-radius:30px;
+}
+.container-plan h2{
+   text-align:center;
+}
+.container-plan h3{
+   margin:0 15px;
+}
+.container-plan h1{
+   margin:0 30px;
+}
+.button{
+   padding:10px;
+   justify-content:center;
+   align-items:center;
+   text-align:center;
+}
+
+.nav-bar button a{
+    font-size:13px;
+}
+.nav-bar button a:hover{
+    color:black
+}
+.trainers h2{
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    font-size:25px;
+}
+.card{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    border-radius:20px;
+}
+.profiles img:hover{
+    transform:scale(1.1)
+}
+.profiles{
+     box-shadow:0 150px 150px rgba(100, 112, 156, 0.12);
+     width:300px;
+     height:400px;
+     align-items:center;
+     justify-content:center;
+     text-align:center;
+     border-radius:30px;
+	-webkit-animation: roll-in-left 0.7s ease-out both ;
+	        animation: roll-in-left 0.7s ease-out both;
+}
+.profiles img{
+    width:250px;
+    height:250px;
+}
+.service-one img:hover{
+    transform:scale(1.1);
+}
+.gallery h1{
+    font-size:25px;
+    text-align:center;
+    padding:10px;
+}
+
+@keyframes gym{
+    10%{
+        background-image:url(samuel-girven-fqMu99l8sqo-unsplash.jpg);
+        background-size: cover;
+    }
+    20%{
+        background-image: url(lucia-caminos-gym-3840x2160-27213.jpg);
+        background-size:cover;
+    }
+    30%{
+        background-image:url(karsten-winegeart-0Wra5YYVQJE-unsplash.jpg);
+        background-size:cover;
+    }
+    
+}
+@keyframes roll-in-left {
+  0% {
+    -webkit-transform: translateX(-800px) rotate(-540deg) ;
+            transform: translateX(-800px) rotate(-540deg);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: translateX(0) rotate(0deg) ;
+            transform: translateX(0) rotate(0deg);
+    opacity: 1;
+  }
+}
